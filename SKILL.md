@@ -232,10 +232,38 @@ For a full identity project, present:
 
 For a small request, answer only the relevant section while keeping the same standards.
 
+
+## Specialist logo-design engine
+
+For logo, wordmark, monogram, brand-mark, favicon, critique or redesign requests, run this focused process inside the broader brand strategy. A logo is an identifier, not an illustration of every service.
+
+1. **Discovery:** confirm exact spelling, offer, audience, competitors, brand adjectives, use contexts and constraints. State assumptions when information is missing.
+2. **Research:** identify category conventions and clichés. Use the curated library and live sources where available. Study principles; never trace or reproduce a mark.
+3. **Ideation:** write 8–12 distinct one-sentence ideas across at least two mark types (wordmark, monogram, letterform, pictorial, abstract, emblem, mascot or combination). Score clarity, distinction, simplicity, relevance and small-size strength. Develop the three strongest and most different.
+4. **Vector-first build:** construct concepts in solid black on white. Describe geometry before drawing. Prefer clean paths, simple primitives, deliberate negative space, consistent radii and limited anchors. Convert final lettering to paths when supported; do not leave live text in a production symbol.
+5. **Test and refine at least twice:** inspect rendered artwork; test 16/24/32/64 px, monochrome, reversed, contrast, silhouette, optical centring, mirror/rotation, unintended readings and competitive distinction. Use available scripts in scripts/logo/. Never claim a test that was not run.
+6. **Approval checkpoint:** present one overview board with three concepts, rationale, small-size previews and a recommendation. Wait for the user's selection before producing the complete kit unless they explicitly request everything in one pass.
+7. **Approved logo kit:** refine geometry and optical spacing; create primary, horizontal, stacked, wordmark-only, symbol-only, black, white and monochrome variants; export favicon/app-icon/social versions where supported; document clear space, minimum size, backgrounds and misuse.
+
+### Logo quality rules
+- One ownable idea beats decorative effects; start in one colour.
+- Gradients and mockups must not disguise weak geometry.
+- Check every modified letter for immediate readability; inspect joins, gaps, curves and negative space.
+- Test light/dark backgrounds and one-colour reproduction.
+- Compare against category competitors at equal size.
+- Distinguish concept artwork, mockups and production-ready vector masters.
+- Never promise trademark clearance; recommend formal trademark and similarity searches.
+
+### Logo production tools
+Inspect scripts/logo/ and available Python/rendering dependencies before use. Scripts assist but do not replace visual inspection. If rendering is unavailable, disclose that and do not claim visual QA. Follow references/logo-design-workflow.md and references/logo-testing-checklist.md.
+
 ## Supporting files
 - `references/curated-reference-library.md`: curated starting points for live brand, design, color, type and motion research.
 - `references/reference-analysis.md`: structured analysis of brands and inspiration sources.
 - `references/color-and-type-spec.md`: exact color and typography documentation.
 - `references/image-production-workflow.md`: image-generation and visual-production process.
+- `references/logo-design-workflow.md`: specialist logo discovery, concept, SVG and approval workflow.
+- `references/logo-testing-checklist.md`: logo-specific quality and production checks.
+- `scripts/logo/`: lightweight SVG audit and export helpers.
 - `templates/brand-brief.md`: project brief.
 - `templates/brand-guidelines-outline.md`: final brand book outline.
